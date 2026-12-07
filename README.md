@@ -3,7 +3,10 @@
 三套纯本地的交互练习 H5，纯静态部署在 GitHub Pages。
 
 - 访问地址：https://zhenghowy.github.io/h5-prototypes/
-- 仓库地址：https://github.com/zhenghowy/h5-prototypes
+- GitHub 仓库：https://github.com/zhenghowy/h5-prototypes
+- Gitee 镜像：https://gitee.com/zhenghaoyang/h5-prototypes
+
+> Gitee Pages 已下线，Gitee 仓库仅作为代码镜像；在线预览请使用 GitHub Pages。
 
 ## 目录
 
