@@ -10,6 +10,8 @@
   --discipline-soft: #e6eef3;
   --growth: #8a5a44;
   --growth-soft: #f2e7de;
+  --smoke: #6f5a3e;
+  --smoke-soft: #f0e7d8;
   --radius: 24px;
 }
 
@@ -188,6 +190,11 @@ ul {
   --accent-soft: var(--growth-soft);
 }
 
+.smoke {
+  --accent: var(--smoke);
+  --accent-soft: var(--smoke-soft);
+}
+
 .card-top {
   display: flex;
   align-items: flex-start;
@@ -302,7 +309,7 @@ footer {
   }
 
   .grid {
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(2, 1fr);
     align-items: stretch;
   }
 
