@@ -1,23 +1,20 @@
 # h5-prototypes
 
-五套纯本地的交互练习 H5，纯静态，可部署在 GitHub Pages 或腾讯云 EdgeOne Makers。
+四套纯本地的交互练习 H5，纯静态，可部署在 GitHub Pages 或腾讯云 EdgeOne Makers。
+
+书籍类练习已独立到 [book-practices](https://zhenghowy.github.io/book-practices/)：https://github.com/zhenghowy/book-practices
 
 - 访问地址：https://zhenghowy.github.io/h5-prototypes/
 - GitHub 仓库：https://github.com/zhenghowy/h5-prototypes
-- Gitee 镜像：https://gitee.com/zhenghaoyang/h5-prototypes
-
-> Gitee Pages 已下线，Gitee 仓库仅作为代码镜像；在线预览请使用 GitHub Pages。
-
 ## 目录
 
 | 路径 | 内容 |
 | --- | --- |
-| `index.html` | 五套练习的入口页 |
+| `index.html` | 四套练习的入口页（另含书籍实践站入口） |
 | `choice/` | 把选择还给自己：关于冲动、选择与恢复的 8 节练习 |
 | `self-discipline/` | 开始一点点：把自律拆成可执行的小动作 |
 | `growth/` | 生长练习：个人成长 8 节课程 + 此刻、成长轮、记录、4 周计划 |
 | `quit-smoking/` | 我从来不吸烟：身份句、场景钩子、3 分钟延迟与失手复位 |
-| `beyond-threshold/` | 门槛练习：基于《超越生死门》的专注、倒序复盘与内在戒律，8 节课程 + 定心工具 |
 
 ## 特点
 
@@ -51,5 +48,3 @@ python3 -m http.server 4521
 这些页面是自助练习，不是心理治疗、诊断或医疗建议，也不承诺确定结果。如果持续情绪低落、失眠、失去兴趣，或出现伤害自己的念头，请尽快联系可信任的人或当地专业心理/医疗资源。
 
 「我从来不吸烟」来自一篇个人经验叙述，不是临床戒烟指南。尼古丁依赖和戒断反应对一部分人是真实存在的；如需药物或行为干预，可咨询当地戒烟门诊或拨打 12320 卫生健康热线。出现胸痛、晕厥或严重呼吸困难时，请立即就医。
-
-「门槛练习」是《超越生死门》（鲁道夫·史丹勒）的阅读陪伴，不摘录原文，也不复述书中的灵视、业力等形而上主张。它是一套专注与自我观察的练习，不是宗教服务、心理治疗或医疗建议，不承诺任何超自然能力。如果你有精神疾病史、正在服药或近期经历重大丧失，开始这类内观练习前请先咨询专业人士。
