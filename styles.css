@@ -12,6 +12,8 @@
   --growth-soft: #f2e7de;
   --smoke: #6f5a3e;
   --smoke-soft: #f0e7d8;
+  --threshold: #3e4a6b;
+  --threshold-soft: #e9ebf3;
   --radius: 24px;
 }
 
@@ -195,6 +197,11 @@ ul {
   --accent-soft: var(--smoke-soft);
 }
 
+.threshold {
+  --accent: var(--threshold);
+  --accent-soft: var(--threshold-soft);
+}
+
 .card-top {
   display: flex;
   align-items: flex-start;
@@ -311,6 +318,13 @@ footer {
   .grid {
     grid-template-columns: repeat(2, 1fr);
     align-items: stretch;
+  }
+
+  .grid > .card:last-child:nth-child(odd) {
+    grid-column: 1 / -1;
+    width: 100%;
+    max-width: 620px;
+    justify-self: center;
   }
 
   .card {
